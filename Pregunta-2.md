@@ -10,7 +10,7 @@ val e1 = (x: Double) => -x * x + 8*x - 12 val respuesta1 = integracion(e1,3,5) `
 
 ![image](https://github.com/LeninG2004/Proyecto-Programacion-Funcional-y-Reactivo/assets/116179158/9aa76de6-7958-427b-a19b-5d0ab8665646)
 
-``` scala 
+```` scala `
 val e2 = (x: Double) => 3*(x*x)
 val respuesta2 = integracion(e2,0,2) ```
 
