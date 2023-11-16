@@ -30,5 +30,7 @@ Formula en los ejercicios:
 ![image](https://github.com/LeninG2004/Proyecto-Programacion-Funcional-y-Reactivo/assets/116179158/361edd2d-9fb8-4860-a256-47cc38c5910d)
 ![image](https://github.com/LeninG2004/Proyecto-Programacion-Funcional-y-Reactivo/assets/116179158/26ac3772-8fa7-4976-8f86-58f357d7ac28)
 
+![image](https://github.com/LeninG2004/Proyecto-Programacion-Funcional-y-Reactivo/assets/116179158/48a6da71-9214-4439-927b-a242a6d327ff)
+![image](https://github.com/LeninG2004/Proyecto-Programacion-Funcional-y-Reactivo/assets/116179158/d647b4e4-d200-41b6-81b2-7ec8e8b1a1ca)
 
 
