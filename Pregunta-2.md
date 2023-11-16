@@ -2,7 +2,8 @@
 
 ![image](https://github.com/LeninG2004/Proyecto-Programacion-Funcional-y-Reactivo/assets/116179158/b32768bd-bddb-4744-b470-129f1930dd49)
 
-val e1 = (x: Double) => -x * x + 8*x - 12                                                                                                              val respuesta1 = integracion(e1,3,5)
+``` scala 
+val e1 = (x: Double) => -x * x + 8*x - 12 val respuesta1 = integracion(e1,3,5) 
 ![image](https://github.com/LeninG2004/Proyecto-Programacion-Funcional-y-Reactivo/assets/116179158/586145f2-f968-402b-9467-3244d5fe752a)
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
