@@ -57,7 +57,8 @@ val respuesta5 = integracion(e5,0,1)
 
 ```scala 
 val e6 = (x: Double) => 1 / (math.pow((x-1),1/2))
-val respuesta6 = integracion(e6,2,3)```
+val respuesta6 = integracion(e6,2,3)
+```
 ![image](https://github.com/LeninG2004/Proyecto-Programacion-Funcional-y-Reactivo/assets/116179158/6431c5cb-b5d3-43f8-89e3-f7af1ed38b61)
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
