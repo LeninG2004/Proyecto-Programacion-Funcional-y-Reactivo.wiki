@@ -19,3 +19,20 @@ val respuesta3 = integracion(e3,-1,1)
 
 val e4 = (x: Double) => (2*x + 1)/(math.pow(x,2)+ x)
 val respuesta4 = integracion(e4,1,2)
+
+![image](https://github.com/LeninG2004/Proyecto-Programacion-Funcional-y-Reactivo/assets/116179158/39394c8f-2e4b-4848-b62f-9874d781d43c)
+
+val e = math.E
+val e5 = (x: Double) => math.pow(e,x)
+val respuesta5 = integracion(e5,0,1)
+
+![image](https://github.com/LeninG2004/Proyecto-Programacion-Funcional-y-Reactivo/assets/116179158/1bdaf58f-b56c-452a-95a9-f3f3d493de91)
+
+val e6 = (x: Double) => 1 / (math.pow((x-1),1/2))
+val respuesta6 = integracion(e6,2,3)
+
+![image](https://github.com/LeninG2004/Proyecto-Programacion-Funcional-y-Reactivo/assets/116179158/9da8d1bc-0b71-402e-91db-4a7de5279602)
+
+val e7 = (x:Double) => 1/ (1+math.pow(x,2))
+val respuesta7 = integracion(e7,0,1)
+
