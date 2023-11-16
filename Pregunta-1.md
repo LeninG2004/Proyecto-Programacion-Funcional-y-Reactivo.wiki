@@ -1,5 +1,4 @@
-# Programacion Funcional y Reactiva
-![image](https://github.com/LeninG2004/Proyecto-Programacion-Funcional-y-Reactivo/assets/116179158/0873deaa-221f-4a02-8a14-66d29aea1829)
+
 ## ### ## Crear una función con nombre (integracion) que use el método de Simpson para calcular el valor aproximado de cualquier función . Se recomienda analizar lo siguiente:
 
 def integracion(f: Double => Double, a: Int, b: Int) = (b - a) * (f(a) + 4 * f((a + b) / 2) + f(b)) / 6
